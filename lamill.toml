@@ -11,6 +11,10 @@ custom_domains = [
     "disclosur.dev",
 ]
 
+[index]
+indexnow_key = "87b86d36a6df8b755fe66e3fccdf2161"
+indexnow_enabled = true
+
 [stack]
 framework = "astro"
 
